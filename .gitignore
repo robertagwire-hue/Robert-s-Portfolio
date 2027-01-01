@@ -1,0 +1,10 @@
+# Local secrets and dependencies
+.env
+.env.*
+!.env.example
+node_modules/
+.vercel/
+
+# Operating system files
+Thumbs.db
+.DS_Store
